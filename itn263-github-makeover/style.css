@@ -1,0 +1,123 @@
+/* 1. Global Styles */
+body {
+    margin: 0;
+    font-family: 'Ariel Black', sans-serif;
+    color: #333;
+    
+}
+
+header {
+background-color: #003366;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.intro-text {
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #FCD12A;
+}
+/* 2. Mobile-First Hero Section */
+.hero {
+    background: #cc0000;
+    color: white;
+    padding: 50px 20px;
+}
+.hero-description {
+    color: yellow;
+    font-weight: bold;
+}
+.cta-button {
+    background-color: white;
+    color: #cc0000;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.content-grid {
+    padding: 20px;
+
+}
+
+.card {
+    background: forestgreen;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-bottom: 5px solid #003366;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Container for the families */
+
+.favorites-section {
+    text-align: center;
+}
+.families-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 column on mobile */
+    gap: 30px;
+    padding: 20px;
+    background-color: #003366;
+}
+
+/* Individual Family Cards */
+.family-card {
+    background-color: #F08080;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-bottom: 5px solid navy;
+    margin-bottom: 20px;
+}
+
+.family-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* This crops the photos so they are all the same height! */
+    border-radius: 5px;
+}
+
+.family-name {
+    text-align: center;
+    font-weight: bold;
+}
+
+.card-description {
+    text-align: center;
+    font-weight: bold;
+}
+/* 3. MEDIA QUERY (For Screens wider than 768px) */
+@media screen and (min-width: 768px) {
+    .content-grid {
+        display: flex; /* Makes the cards sit side-by-side on desktop */
+        justify-content: center;
+        gap: 20px;
+    }
+    
+    .card {
+        flex: 1;
+        max-width: 400px;
+    }
+    .families-grid {
+        grid-template-columns: 1fr 1fr;
+        display: grid;
+    }
+}
